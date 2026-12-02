@@ -34,8 +34,6 @@ Para colocar a API em funcionamento de ponta a ponta e garantir consistência na
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-blue)
 ![JWT](https://img.shields.io/badge/Auth-JWT-informational)
 ![Docker](https://img.shields.io/badge/Docker-Compose-important)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
-
 
 ---
 
